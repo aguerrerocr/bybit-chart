@@ -17,7 +17,7 @@ jobs:
       - run: npm install
       - run: |
           mkdir www
-          cp index.html manifest.json sw.js www/
+          cp index.html manifest.json sw.js lightweight-charts.standalone.production.js www/
           cp -r icons www/icons
       - run: npx cap add android && npx cap sync android
       - run: |
